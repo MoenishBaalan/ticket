@@ -1,0 +1,336 @@
+PAGE TITLE
+Vettri Theatres RGB Laser, Chrompet, Chennai — Showtimes & Movie Tickets | District
+
+MOVIE MATCHES AND HTML
+
+TAG: DIV
+CLASS: 
+TEXT: Which latest movies are running in Udgir? The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<div class=""><h3 class="dds-m-0"><button id="footer-v2-4-trigger" type="button" aria-expanded="false" aria-controls="footer-v2-4-content" class="dds-flex dds-w-full dds-cursor-pointer dds-appearance-none dds-items-center dds-justify-between dds-gap-4 dds-border-0 dds-bg-transparent dds-px-4 dds-py-3.5 dds-text-left dds-transition-colors md:dds-px-5 md:dds-py-4 dds-text-[var(--color-text-primary)] hover:dds-bg-[var(--color-surface-transparent)] !dds-bg-transparent dds-bg-transparent dds-bg-none dds-border-0 dds-border-solid dds-border-transparent dds-border-0"><span class="text-title4">Which latest movies are running in Udgir?</span><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" class="dds-shrink-0" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M7.49902 9.74951L11.9998 14.2503L16.5006 9.74951" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></h3><div class="dds-grid dds-transition-[grid-template-rows] dds-duration-300 dds-ease-in-out" style="grid-template-rows: 0fr;"><div id="footer-v2-4-content" role="region" aria-labelledby="footer-v2-4-trigger" aria-hidden="true" class="dds-overflow-hidden"><div class="text-body2 dds-px-4 dds-pb-4 dds-pt-2 dds-text-[var(--color-text-secondary)] md:dds-px-5 md:dds-pt-3 seo-footer-v2-answer"><div class="html-render-container"><p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-grid dds-transition-[grid-template-rows] dds-duration-300 dds-ease-in-out
+TEXT: The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<div class="dds-grid dds-transition-[grid-template-rows] dds-duration-300 dds-ease-in-out" style="grid-template-rows: 0fr;"><div id="footer-v2-4-content" role="region" aria-labelledby="footer-v2-4-trigger" aria-hidden="true" class="dds-overflow-hidden"><div class="text-body2 dds-px-4 dds-pb-4 dds-pt-2 dds-text-[var(--color-text-secondary)] md:dds-px-5 md:dds-pt-3 seo-footer-v2-answer"><div class="html-render-container"><p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" class="text-blue-600 hover:underline">Makkal Kaavalan movie</a>, <a href="https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240" class="text-blue-600 hover:underline">Mayan: Beyond the Shadows movie</a>, <a href="https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295" class="text-blue-600 hover:underline">Aakasamlo Oka Tara movie</a>. Book best seats on district by choosing the date and picking your favourable time slots.</p></div></div></div></div>
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-overflow-hidden
+TEXT: The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<div id="footer-v2-4-content" role="region" aria-labelledby="footer-v2-4-trigger" aria-hidden="true" class="dds-overflow-hidden"><div class="text-body2 dds-px-4 dds-pb-4 dds-pt-2 dds-text-[var(--color-text-secondary)] md:dds-px-5 md:dds-pt-3 seo-footer-v2-answer"><div class="html-render-container"><p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" class="text-blue-600 hover:underline">Makkal Kaavalan movie</a>, <a href="https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240" class="text-blue-600 hover:underline">Mayan: Beyond the Shadows movie</a>, <a href="https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295" class="text-blue-600 hover:underline">Aakasamlo Oka Tara movie</a>. Book best seats on district by choosing the date and picking your favourable time slots.</p></div></div></div>
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: text-body2 dds-px-4 dds-pb-4 dds-pt-2 dds-text-[var(--color-text-secondary)] md:dds-px-5 md:dds-pt-3 seo-footer-v2-answer
+TEXT: The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<div class="text-body2 dds-px-4 dds-pb-4 dds-pt-2 dds-text-[var(--color-text-secondary)] md:dds-px-5 md:dds-pt-3 seo-footer-v2-answer"><div class="html-render-container"><p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" class="text-blue-600 hover:underline">Makkal Kaavalan movie</a>, <a href="https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240" class="text-blue-600 hover:underline">Mayan: Beyond the Shadows movie</a>, <a href="https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295" class="text-blue-600 hover:underline">Aakasamlo Oka Tara movie</a>. Book best seats on district by choosing the date and picking your favourable time slots.</p></div></div>
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: html-render-container
+TEXT: The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<div class="html-render-container"><p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" class="text-blue-600 hover:underline">Makkal Kaavalan movie</a>, <a href="https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240" class="text-blue-600 hover:underline">Mayan: Beyond the Shadows movie</a>, <a href="https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295" class="text-blue-600 hover:underline">Aakasamlo Oka Tara movie</a>. Book best seats on district by choosing the date and picking your favourable time slots.</p></div>
+----------------------------------------------------------------------
+
+TAG: P
+CLASS: 
+TEXT: The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+HTML:
+<p>The trending movies now showing in Udgir are <a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>, <a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" class="text-blue-600 hover:underline">Eetha movie</a>, <a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" class="text-blue-600 hover:underline">Maatrubhumi: May War Rest in Peace movie</a>, <a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" class="text-blue-600 hover:underline">Ramayana movie</a>, <a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" class="text-blue-600 hover:underline">Vrushakarma movie</a>, <a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" class="text-blue-600 hover:underline">Alias Rukmini movie</a>, <a href="https://www.district.in/movies/train-movie-tickets-MV168832" class="text-blue-600 hover:underline">Train movie</a>, <a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" class="text-blue-600 hover:underline">Makkal Kaavalan movie</a>, <a href="https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240" class="text-blue-600 hover:underline">Mayan: Beyond the Shadows movie</a>, <a href="https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295" class="text-blue-600 hover:underline">Aakasamlo Oka Tara movie</a>. Book best seats on district by choosing the date and picking your favourable time slots.</p>
+----------------------------------------------------------------------
+
+TAG: A
+CLASS: text-blue-600 hover:underline
+TEXT: Avengers: Doomsday movie
+HTML:
+<a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" class="text-blue-600 hover:underline">Avengers: Doomsday movie</a>
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-max-h-initial dds-relative dds-flex dds-min-w-full dds-flex-col dds-gap-5 dds-mb-0
+TEXT: Explore more Now playing in Gurugram Upcoming movies Upcoming movies by language Movies by language Movies by genre Avengers: Doomsday movie Eetha movie Maatrubhumi: May War Rest in Peace movie Ramayana movie Vrushakarma movie Alias Rukmini movie Train movie Makkal Kaavalan movie Mayan: Beyond the Shadows movie Aakasamlo Oka Tara movie
+HTML:
+<div class="dds-max-h-initial dds-relative dds-flex dds-min-w-full dds-flex-col dds-gap-5 dds-mb-0"><div class="dds-mx-auto dds-flex dds-w-full dds-flex-col dds-gap-5 dds-px-[24px] md:dds-max-w-[1312px] md:dds-px-0"><div class="dds-flex dds-w-full dds-flex-col dds-gap-0"><div class="dds-flex dds-flex-col dds-gap-1 md:dds-gap-3 dds-items-baseline dds-w-full"><div class="dds-flex dds-items-center dds-gap-3 dds-w-full dds-text-xs dds-normal-case dds-text-lg md:dds-text-2xl dds-font-medium dds-leading-[14px] dds-tracking-[1.2px]"><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div><span class="dds-text-primary dds-text-base dds-font-medium text-center sm:dds-max-w-none dds-text-xl md:dds-text-2xl dds-text-primary dds-font-semibold dds-mb-5 md:dds-mb-6" style="line-height: 20px; letter-spacing: 0px;">Explore more</span><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-rotate-180 dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div></div></div><div class="dds-flex dds-w-full dds-flex-col"><div class="dds-no-scrollbar dds-relative dds-z-[1] dds-overflow-x-auto"><div role="tablist" aria-label="Explore more" class="dds-relative dds-flex dds-w-max dds-items-end dds-gap-7 dds-pb-[8px]"><butt
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-mx-auto dds-flex dds-w-full dds-flex-col dds-gap-5 dds-px-[24px] md:dds-max-w-[1312px] md:dds-px-0
+TEXT: Explore more Now playing in Gurugram Upcoming movies Upcoming movies by language Movies by language Movies by genre Avengers: Doomsday movie Eetha movie Maatrubhumi: May War Rest in Peace movie Ramayana movie Vrushakarma movie Alias Rukmini movie Train movie Makkal Kaavalan movie Mayan: Beyond the Shadows movie Aakasamlo Oka Tara movie
+HTML:
+<div class="dds-mx-auto dds-flex dds-w-full dds-flex-col dds-gap-5 dds-px-[24px] md:dds-max-w-[1312px] md:dds-px-0"><div class="dds-flex dds-w-full dds-flex-col dds-gap-0"><div class="dds-flex dds-flex-col dds-gap-1 md:dds-gap-3 dds-items-baseline dds-w-full"><div class="dds-flex dds-items-center dds-gap-3 dds-w-full dds-text-xs dds-normal-case dds-text-lg md:dds-text-2xl dds-font-medium dds-leading-[14px] dds-tracking-[1.2px]"><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div><span class="dds-text-primary dds-text-base dds-font-medium text-center sm:dds-max-w-none dds-text-xl md:dds-text-2xl dds-text-primary dds-font-semibold dds-mb-5 md:dds-mb-6" style="line-height: 20px; letter-spacing: 0px;">Explore more</span><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-rotate-180 dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div></div></div><div class="dds-flex dds-w-full dds-flex-col"><div class="dds-no-scrollbar dds-relative dds-z-[1] dds-overflow-x-auto"><div role="tablist" aria-label="Explore more" class="dds-relative dds-flex dds-w-max dds-items-end dds-gap-7 dds-pb-[8px]"><button type="button" role="tab" id="seo-quick-links-tab-tab-0" aria-selected="true" aria-controls="seo-q
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: seo-quick-links-panels dds-mt-1
+TEXT: Avengers: Doomsday movie Eetha movie Maatrubhumi: May War Rest in Peace movie Ramayana movie Vrushakarma movie Alias Rukmini movie Train movie Makkal Kaavalan movie Mayan: Beyond the Shadows movie Aakasamlo Oka Tara movie
+HTML:
+<div class="seo-quick-links-panels dds-mt-1" style="height: 45px;"><div role="tabpanel" id="seo-quick-links-panel-tab-0" aria-labelledby="seo-quick-links-tab-tab-0" aria-hidden="false" class="seo-quick-links-grid" style="--seo-quick-links-columns: 6; --seo-quick-links-column-width: 150px;"><div><a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" title="Avengers: Doomsday movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Avengers: Doomsday movie</a></div><div><a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" title="Eetha movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Eetha movie</a></div><div><a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" title="Maatrubhumi: May War Rest in Peace movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Maatrubhumi: May War Rest in Peace movie</a></div><div><a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" title="Ramayana movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Ramayana movie</a></div><div><a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" title="Vrushakarma movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Vrushakarma movie</a></div><div><a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" title="Alias Rukmini movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Alias Rukmini movie</a></div><div><a href="https://www.district.in/movies/train-movie-tickets-MV168832" title="Train movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Train movie</a></div><div><a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" title="Makkal Kaavalan movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Makkal Kaav
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: seo-quick-links-grid
+TEXT: Avengers: Doomsday movie Eetha movie Maatrubhumi: May War Rest in Peace movie Ramayana movie Vrushakarma movie Alias Rukmini movie Train movie Makkal Kaavalan movie Mayan: Beyond the Shadows movie Aakasamlo Oka Tara movie
+HTML:
+<div role="tabpanel" id="seo-quick-links-panel-tab-0" aria-labelledby="seo-quick-links-tab-tab-0" aria-hidden="false" class="seo-quick-links-grid" style="--seo-quick-links-columns: 6; --seo-quick-links-column-width: 150px;"><div><a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" title="Avengers: Doomsday movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Avengers: Doomsday movie</a></div><div><a href="https://www.district.in/movies/eetha-movie-tickets-MV224797" title="Eetha movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Eetha movie</a></div><div><a href="https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390" title="Maatrubhumi: May War Rest in Peace movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Maatrubhumi: May War Rest in Peace movie</a></div><div><a href="https://www.district.in/movies/ramayana-movie-tickets-MV176276" title="Ramayana movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Ramayana movie</a></div><div><a href="https://www.district.in/movies/vrushakarma-movie-tickets-MV210428" title="Vrushakarma movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Vrushakarma movie</a></div><div><a href="https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981" title="Alias Rukmini movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Alias Rukmini movie</a></div><div><a href="https://www.district.in/movies/train-movie-tickets-MV168832" title="Train movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Train movie</a></div><div><a href="https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146" title="Makkal Kaavalan movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Makkal Kaavalan movie</a></div><div><a href="https://www.district.in/movies/ma
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: 
+TEXT: Avengers: Doomsday movie
+HTML:
+<div><a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" title="Avengers: Doomsday movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Avengers: Doomsday movie</a></div>
+----------------------------------------------------------------------
+
+TAG: A
+CLASS: dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline
+TEXT: Avengers: Doomsday movie
+HTML:
+<a href="https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735" title="Avengers: Doomsday movie" class="dds-block dds-truncate dds-text-[13px] dds-font-normal dds-leading-5 dds-tracking-[-0.24px] dds-text-primary hover:dds-underline">Avengers: Doomsday movie</a>
+----------------------------------------------------------------------
+
+PAGE TEXT
+Movies
+Search for events, movies, restaurants...
+Login
+For you
+Dining
+Movies
+Events
+Stores
+Activities
+Play
+Vettri Theatres RGB Laser, Chrompet, Chennai
+1.8 km away
+Grand Southern Trunk Road, Chrompet, Chennai, Tamil Nadu 600044, India
+Get directions
+Services & amenities
+Non cancellable
+RGB Laser
+Food & Beverages
+4K
+Dolby Atmos
+Mobile Ticket
+Parking
+DEC
+6
+Sun
+7
+Mon
+Filters
+Malayalam
+Tamil
+2D
+3D
+After 6 PM
+Premium Seats
+English subtitle
+Available
+Filling fast
+Almost full
+Makkal Kaavalan
+UA16+ | Tamil
+Action, Drama, Thriller
+Tamil
+07:10 PM
+RAKESH VOLT LED
+10:40 PM
+VETTRI
+Train
+UA16+ | Tamil
+Action, Thriller
+Tamil
+10:45 PM
+RAKESH VOLT LED
+Ramayana
+U | Tamil
+Epic, Mythological
+Tamil
+06:30 PM
+VETTRI
+3D
+Mayan: Beyond the Shadows
+UA16+ | Malayalam
+Mystery, Thriller
+Malayalam
+11:00 PM
+KRISH
+AOT
+UA13+ | Tamil
+Drama, Romance
+Tamil
+07:00 PM
+KRISH
+Frequently Asked Questions
+Where is Vettri Theatres RGB Laser located?
+Vettri Theatres RGB Laser is located at Grand Southern Trunk Road, Chrompet, Chennai, Tamil Nadu 600044, India.
+What amenities does Vettri Theatres RGB Laser offer?
+Vettri Theatres RGB Laser offers RGB Laser, Food & Beverages, 4K, Dolby Atmos, Mobile Ticket, Parking.
+Which movies are currently showing at Vettri Theatres RGB Laser?
+Vettri Theatres RGB Laser is currently screening Makkal Kaavalan, Train, Ramayana, Mayan: Beyond the Shadows, AOT.
+What dates are available for booking at Vettri Theatres RGB Laser?
+Vettri Theatres RGB Laser has shows scheduled on 6 December 2026, 7 December 2026.
+Which latest movies are running in Udgir?
+
+The trending movies now showing in Udgir are Avengers: Doomsday movie, Eetha movie, Maatrubhumi: May War Rest in Peace movie, Ramayana movie, Vrushakarma movie, Alias Rukmini movie, Train movie, Makkal Kaavalan movie, Mayan: Beyond the Shadows movie, Aakasamlo Oka Tara movie. Book best seats on district by choosing the date and picking your favourable time slots.
+
+Movies in Udgir by Genre – Action, Comedy, Romance, Thriller & More
+
+Discover movies in Udgir by your favourite genre — action, comedy, romance, thriller, horror, drama, sci-fi, and family films. Browse genre-wise listings of Bollywood, Hollywood, and regional releases, and book the perfect movie night on District. Action, Adventure, Comedy, Drama, Horror, Science Fiction, Fantasy, Romance, Thriller, Animation
+
+Movies in Udgir by Language – Hindi, English, Marathi, Tamil & Telugu
+
+Prefer watching movies in your language? Find the latest Hindi, English, Marathi, Tamil, Telugu, Bengali, Kannada, Malayalam, and Punjabi films playing in Udgir theatres right now. Check showtimes and book tickets instantly on District. Hindi, Tamil, Telugu, English, Malayalam, Kannada, Gujarati, Bengali, Marathi, Japanese
+
+Explore the Best Movies Currently Showing in Popular Cities!
+
+From the heart of Bollywood in Mumbai to the cultural richness of Delhi NCR and the tech-driven vibes of Bengaluru, catch the latest movies in your city. Discover top-rated movies in Hyderabad, enjoy cinematic experiences with movies in Chennai and movies in Pune, or dive into regional hits through movies in Kolkata and movies in Ahmedabad. Explore stories from the heartland with movies in Jaipur, movies in Lucknow, and movies in Indore. For movie lovers in Andhra Pradesh and Telangana, check out movies in Vizag, Guntur, Vijayawada, Nellore, Anantapur, Kurnool, and Kakinada. Down south, enjoy movies in Trivandrum, while western India awaits with movies in Surat. No matter where you are, every city has a screen waiting for you.
+
+Explore more
+Now playing in Gurugram
+Upcoming movies
+Upcoming movies by language
+Movies by language
+Movies by genre
+Avengers: Doomsday movie
+Eetha movie
+Maatrubhumi: May War Rest in Peace movie
+Ramayana movie
+Vrushakarma movie
+Alias Rukmini movie
+Train movie
+Makkal Kaavalan movie
+Mayan: Beyond the Shadows movie
+Aakasamlo Oka Tara movie
+Help
+Contact Us
+Corporate Announcements
+Quick Links
+List your events
+List your restaurant
+Useful Links
+Zomato
+Blinkit
+Feeding India
+Hyperpure
+District MCP
+Eternal SBI Credit Card
+Download App
+
+Scan to Download
+
+Available on iOS & Android
+
+© 2026 District. All rights reserved.
+
+Terms & Conditions
+Privacy Policy
+
+By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines.
+
+LINKS AND BUTTONS
+{'tag': 'A', 'text': 'District Home', 'href': 'https://www.district.in/'}
+{'tag': 'DIV', 'text': 'Movies\nSearch for events, movies, restaurants...', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Movies', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Login', 'href': ''}
+{'tag': 'A', 'text': 'For you', 'href': 'https://www.district.in/'}
+{'tag': 'A', 'text': 'Dining', 'href': 'https://www.district.in/dining/'}
+{'tag': 'A', 'text': 'Movies', 'href': 'https://www.district.in/movies/'}
+{'tag': 'A', 'text': 'Events', 'href': 'https://www.district.in/events/'}
+{'tag': 'A', 'text': 'Stores', 'href': 'https://www.district.in/stores/'}
+{'tag': 'A', 'text': 'Activities', 'href': 'https://www.district.in/activities/'}
+{'tag': 'A', 'text': 'Play', 'href': 'https://www.district.in/play/'}
+{'tag': 'DIV', 'text': 'Like', 'href': ''}
+{'tag': 'DIV', 'text': 'Like', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Get directions', 'href': ''}
+{'tag': 'A', 'text': '6\nSun', 'href': 'https://www.district.in/movies/vettri-theatres-rgb-laser-chrompet-chennai-CD4891?fromdate=2026-12-06'}
+{'tag': 'DIV', 'text': '6\nSun', 'href': ''}
+{'tag': 'A', 'text': '7\nMon', 'href': 'https://www.district.in/movies/vettri-theatres-rgb-laser-chrompet-chennai-CD4891?fromdate=2026-12-07'}
+{'tag': 'DIV', 'text': '7\nMon', 'href': ''}
+{'tag': 'LI', 'text': 'Filters', 'href': ''}
+{'tag': 'LI', 'text': 'Malayalam', 'href': ''}
+{'tag': 'LI', 'text': 'Tamil', 'href': ''}
+{'tag': 'LI', 'text': '2D', 'href': ''}
+{'tag': 'LI', 'text': '3D', 'href': ''}
+{'tag': 'LI', 'text': 'After 6 PM', 'href': ''}
+{'tag': 'LI', 'text': 'Premium Seats', 'href': ''}
+{'tag': 'A', 'text': 'Makkal Kaavalan\nUA16+ | Tamil\nAction, Drama, Thriller', 'href': 'https://www.district.in/movies/makkal-kaavalan-movie-tickets-in-chennai-MV235146'}
+{'tag': 'LI', 'text': '07:10 PM\nRAKESH VOLT LED', 'href': ''}
+{'tag': 'A', 'text': '', 'href': 'https://www.district.in/movies/seat-layout/8xkwre26r3t?encsessionid=4891-35584__1796564400__13__6362-obfb16-8xkwre26r3t&freeseating=false&fromsessions=true&type=CINEMAS&contentid=235146'}
+{'tag': 'LI', 'text': '10:40 PM\nVETTRI', 'href': ''}
+{'tag': 'A', 'text': 'Train\nUA16+ | Tamil\nAction, Thriller', 'href': 'https://www.district.in/movies/train-movie-tickets-in-chennai-MV168832'}
+{'tag': 'LI', 'text': '10:45 PM\nRAKESH VOLT LED', 'href': ''}
+{'tag': 'A', 'text': 'Ramayana\nU | Tamil\nEpic, Mythological', 'href': 'https://www.district.in/movies/ramayana-movie-tickets-in-chennai-MV176276'}
+{'tag': 'LI', 'text': '06:30 PM\nVETTRI\n3D', 'href': ''}
+{'tag': 'A', 'text': 'Mayan: Beyond the Shadows\nUA16+ | Malayalam\nMystery, Thriller', 'href': 'https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-in-chennai-MV237240'}
+{'tag': 'LI', 'text': '11:00 PM\nKRISH', 'href': ''}
+{'tag': 'A', 'text': 'AOT\nUA13+ | Tamil\nDrama, Romance', 'href': 'https://www.district.in/movies/aot-movie-tickets-in-chennai-MV239967'}
+{'tag': 'LI', 'text': '07:00 PM\nKRISH', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Where is Vettri Theatres RGB Laser located?', 'href': ''}
+{'tag': 'BUTTON', 'text': 'What amenities does Vettri Theatres RGB Laser offer?', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Which movies are currently showing at Vettri Theatres RGB Laser?', 'href': ''}
+{'tag': 'BUTTON', 'text': 'What dates are available for booking at Vettri Theatres RGB Laser?', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Which latest movies are running in Udgir?', 'href': ''}
+{'tag': 'A', 'text': 'Avengers: Doomsday movie', 'href': 'https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735'}
+{'tag': 'A', 'text': 'Eetha movie', 'href': 'https://www.district.in/movies/eetha-movie-tickets-MV224797'}
+{'tag': 'A', 'text': 'Maatrubhumi: May War Rest in Peace movie', 'href': 'https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390'}
+{'tag': 'A', 'text': 'Ramayana movie', 'href': 'https://www.district.in/movies/ramayana-movie-tickets-MV176276'}
+{'tag': 'A', 'text': 'Vrushakarma movie', 'href': 'https://www.district.in/movies/vrushakarma-movie-tickets-MV210428'}
+{'tag': 'A', 'text': 'Alias Rukmini movie', 'href': 'https://www.district.in/movies/alias-rukmini-movie-tickets-MV229981'}
+{'tag': 'A', 'text': 'Train movie', 'href': 'https://www.district.in/movies/train-movie-tickets-MV168832'}
+{'tag': 'A', 'text': 'Makkal Kaavalan movie', 'href': 'https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146'}
+{'tag': 'A', 'text': 'Mayan: Beyond the Shadows movie', 'href': 'https://www.district.in/movies/mayan-beyond-the-shadows-movie-tickets-MV237240'}
+{'tag': 'A', 'text': 'Aakasamlo Oka Tara movie', 'href': 'https://www.district.in/movies/aakasamlo-oka-tara-movie-tickets-MV203295'}
+{'tag': 'BUTTON', 'text': 'Movies in Udgir by Genre – Action, Comedy, Romance, Thriller & More', 'href': ''}
+{'tag': 'A', 'text': 'Action', 'href': 'https://www.district.in/movies/action-movies-in-udgir'}
+{'tag': 'A', 'text': 'Adventure', 'href': 'https://www.district.in/movies/adventure-movies-in-udgir'}
+{'tag': 'A', 'text': 'Comedy', 'href': 'https://www.district.in/movies/comedy-movies-in-udgir'}
+{'tag': 'A', 'text': 'Drama', 'href': 'https://www.district.in/movies/drama-movies-in-udgir'}
+{'tag': 'A', 'text': 'Horror', 'href': 'https://www.district.in/movies/horror-movies-in-udgir'}
+{'tag': 'A', 'text': 'Science Fiction', 'href': 'https://www.district.in/movies/science-fiction-movies-in-udgir'}
+{'tag': 'A', 'text': 'Fantasy', 'href': 'https://www.district.in/movies/fantasy-movies-in-udgir'}
+{'tag': 'A', 'text': 'Romance', 'href': 'https://www.district.in/movies/romance-movies-in-udgir'}
+{'tag': 'A', 'text': 'Thriller', 'href': 'https://www.district.in/movies/thriller-movies-in-udgir'}
+{'tag': 'A', 'text': 'Animation', 'href': 'https://www.district.in/movies/animation-movies-in-udgir'}
+{'tag': 'BUTTON', 'text': 'Movies in Udgir by Language – Hindi, English, Marathi, Tamil & Telugu', 'href': ''}
+{'tag': 'A', 'text': 'Hindi', 'href': 'https://www.district.in/movies/hindi-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Tamil', 'href': 'https://www.district.in/movies/tamil-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Telugu', 'href': 'https://www.district.in/movies/telugu-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'English', 'href': 'https://www.district.in/movies/english-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Malayalam', 'href': 'https://www.district.in/movies/malayalam-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Kannada', 'href': 'https://www.district.in/movies/kannada-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Gujarati', 'href': 'https://www.district.in/movies/gujarati-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Bengali', 'href': 'https://www.district.in/movies/bengali-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Marathi', 'href': 'https://www.district.in/movies/marathi-movies-tickets-in-udgir'}
+{'tag': 'A', 'text': 'Japanese', 'href': 'https://www.district.in/movies/japanese-movies-tickets-in-udgir'}
+{'tag': 'BUTTON', 'text': 'Explore the Best Movies Currently Showing in Popular Cities!', 'href': ''}
+{'tag': 'A', 'text': 'Mumbai', 'href': 'https://www.district.in/movies/mumbai-movie-tickets'}
+{'tag': 'A', 'text': 'Delhi NCR', 'href': 'https://www.district.in/movies/delhi-ncr-movie-tickets'}
+{'tag': 'A', 'text': 'Bengaluru', 'href': 'https://www.district.in/movies/bengaluru-movie-tickets'}
+{'tag': 'A', 'text': 'Hyderabad', 'href': 'https://www.district.in/movies/hyderabad-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Chennai', 'href': 'https://www.district.in/movies/chennai-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Pune', 'href': 'https://www.district.in/movies/pune-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Kolkata', 'href': 'https://www.district.in/movies/kolkata-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Ahmedabad', 'href': 'https://www.district.in/movies/ahmedabad-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Jaipur', 'href': 'https://www.district.in/movies/jaipur-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Lucknow', 'href': 'https://www.district.in/movies/lucknow-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Indore', 'href': 'https://www.district.in/movies/indore-movie-tickets'}
+{'tag': 'A', 'text': 'movies in Vizag', 'href': 'https://www.district.in/movies/vizag-movie-tickets'}
+{'tag': 'A', 'text': 'Guntur', 'href': 'https://www.district.in/movies/guntur-movie-tickets'}
+{'tag': 'A', 'text': 'Vijayawada', 'href': 'https://www.district.in/movies/vijayawada-movie-tickets'}
+{'tag': 'A', 'text': 'Nellore', 'href': 'https://www.district.in/movies/nellore-movie-tickets'}
+{'tag': 'A', 'text': 'Anantapur', 'href': 'https://www.district.in/movies/anantapur-movie-tickets'}
+{'tag': 'A', 'text': 'Kurnool', 'href': 'https://www.district.in/movies/kurnool-movie-tickets'}
+{'tag': 'A', 'text': 'Kakinada', 'href': 'https://www.district.in/movies/kakinada-movie-tickets'}
+{'tag': 'A', 'text': 'Surat', 'href': 'https://www.district.in/movies/surat-movie-tickets'}
+{'tag': 'BUTTON', 'text': 'Now playing in Gurugram', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Upcoming movies', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Upcoming movies by language', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Movies by language', 'href': ''}
+{'tag': 'BUTTON', 'text': 'Movies by genre', 'href': ''}
+{'tag': 'A', 'text': 'Avengers: Doomsday movie', 'href': 'https://www.district.in/movies/avengers-doomsday-movie-tickets-MV176735'}

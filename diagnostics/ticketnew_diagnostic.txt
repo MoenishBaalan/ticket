@@ -1,0 +1,347 @@
+PAGE TITLE
+Vettri Theatres Rgb Laser, Chrompet, Chennai Ponneri - Movie Show Timings & Ticket Price @ Ticketnew.com
+
+MOVIE MATCHES AND HTML
+
+TAG: DIV
+CLASS: CinemaDetailsV2-module-scss-module__f4gTDa__snippetContainer
+TEXT: Cinema Halls and Theatres in Top Cities Delhi NCR Bengaluru Chennai Gurgaon Jaipur Mumbai Pune Hyderabad Ghaziabad Noida Kolkata Agra Ahmedabad Now Showing in Ponneri O.M: Operation Mole UA16+ • Tamil Bookings Open Avengers: Doomsday UA16+ • Tamil, English New Release Train UA16+ • Tamil New Release Makkal Kaavalan UA16+ • Tamil Ramayana U • Tamil, Hindi New Release Vrushakarma UA16+ • Telugu, Tamil Explore Latest Movies in Ponneri by Language Hindi Movies English Movies Telugu Movies Tamil Movies Kannada Movies Bengali Movies Bhojpuri Movies Malayalam Movies Odia Movies Marathi Movies Punjabi Movies Explore Latest Movies in Ponneri by Genre Comedy Movies Action Movies Drama Movies Romance Movies Horror Movies Thriller Movies Crime Movies Mystery Movies Biography Movies Adventure Movies Animation Movies Family Movies
+HTML:
+<div id="bottom-seo-content" class="CinemaDetailsV2-module-scss-module__f4gTDa__snippetContainer"><div class="dds-flex dds-w-full dds-max-w-[1264px] dds-flex-col dds-items-center dds-gap-10 md:dds-gap-[68px] CinemaDetailsV2-module-scss-module__f4gTDa__layoutParser"><div class="dds-flex dds-w-full dds-flex-col dds-gap-6 md:dds-gap-8 CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillRail"><div class="dds-mx-[24px] dds-flex dds-min-h-[16px] dds-flex-row dds-items-center dds-gap-4 md:dds-mx-[0px]"><div class="dds-flex dds-flex-col dds-gap-1 md:dds-gap-3 dds-items-baseline dds-w-full"><div class="dds-flex dds-items-center dds-gap-3 dds-w-full dds-text-xs dds-normal-case dds-text-lg md:dds-text-2xl dds-font-medium dds-leading-[14px] dds-tracking-[1.2px]"><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div><span class="dds-text-primary dds-text-base dds-font-medium text-center sm:dds-max-w-none dds-text-xl md:dds-text-2xl dds-text-primary dds-font-semibold CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillTitle" style="line-height: 20px; letter-spacing: 0px;">Cinema Halls and Theatres in Top Cities</span><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-rotate-180 dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-flex dds-w-full dds-max-w-[1264px] dds-flex-col dds-items-center dds-gap-10 md:dds-gap-[68px] CinemaDetailsV2-module-scss-module__f4gTDa__layoutParser
+TEXT: Cinema Halls and Theatres in Top Cities Delhi NCR Bengaluru Chennai Gurgaon Jaipur Mumbai Pune Hyderabad Ghaziabad Noida Kolkata Agra Ahmedabad Now Showing in Ponneri O.M: Operation Mole UA16+ • Tamil Bookings Open Avengers: Doomsday UA16+ • Tamil, English New Release Train UA16+ • Tamil New Release Makkal Kaavalan UA16+ • Tamil Ramayana U • Tamil, Hindi New Release Vrushakarma UA16+ • Telugu, Tamil Explore Latest Movies in Ponneri by Language Hindi Movies English Movies Telugu Movies Tamil Movies Kannada Movies Bengali Movies Bhojpuri Movies Malayalam Movies Odia Movies Marathi Movies Punjabi Movies Explore Latest Movies in Ponneri by Genre Comedy Movies Action Movies Drama Movies Romance Movies Horror Movies Thriller Movies Crime Movies Mystery Movies Biography Movies Adventure Movies Animation Movies Family Movies
+HTML:
+<div class="dds-flex dds-w-full dds-max-w-[1264px] dds-flex-col dds-items-center dds-gap-10 md:dds-gap-[68px] CinemaDetailsV2-module-scss-module__f4gTDa__layoutParser"><div class="dds-flex dds-w-full dds-flex-col dds-gap-6 md:dds-gap-8 CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillRail"><div class="dds-mx-[24px] dds-flex dds-min-h-[16px] dds-flex-row dds-items-center dds-gap-4 md:dds-mx-[0px]"><div class="dds-flex dds-flex-col dds-gap-1 md:dds-gap-3 dds-items-baseline dds-w-full"><div class="dds-flex dds-items-center dds-gap-3 dds-w-full dds-text-xs dds-normal-case dds-text-lg md:dds-text-2xl dds-font-medium dds-leading-[14px] dds-tracking-[1.2px]"><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div><span class="dds-text-primary dds-text-base dds-font-medium text-center sm:dds-max-w-none dds-text-xl md:dds-text-2xl dds-text-primary dds-font-semibold CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillTitle" style="line-height: 20px; letter-spacing: 0px;">Cinema Halls and Theatres in Top Cities</span><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-rotate-180 dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div></div></div></div><div class="dds-relative dds-w-full"><butt
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-flex dds-flex-col dds-gap-6 md:dds-gap-8 dds-w-full CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillRail
+TEXT: Now Showing in Ponneri O.M: Operation Mole UA16+ • Tamil Bookings Open Avengers: Doomsday UA16+ • Tamil, English New Release Train UA16+ • Tamil New Release Makkal Kaavalan UA16+ • Tamil Ramayana U • Tamil, Hindi New Release Vrushakarma UA16+ • Telugu, Tamil
+HTML:
+<div class="dds-flex dds-flex-col dds-gap-6 md:dds-gap-8 dds-w-full CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillRail"><div class="dds-flex dds-items-center dds-gap-4 dds-mx-[24px] md:dds-mx-[0px]"><div class="dds-flex dds-flex-col dds-gap-1 md:dds-gap-3 dds-items-baseline dds-w-full"><div class="dds-flex dds-items-center dds-gap-3 dds-w-full dds-text-xs dds-normal-case dds-text-lg md:dds-text-2xl dds-font-medium dds-leading-[14px] dds-tracking-[1.2px]"><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div><span class="dds-text-primary dds-text-base dds-font-medium text-center sm:dds-max-w-none dds-text-xl md:dds-text-2xl dds-text-primary dds-font-semibold CinemaDetailsV2-module-scss-module__f4gTDa__cinemaPillTitle" style="line-height: 20px; letter-spacing: 0px;">Now Showing in Ponneri</span><div class="dds-hidden dds-flex-grow dds-h-0.5 md:dds-h-[5px] dds-bg-no-repeat dds-bg-cover dds-rotate-180 dds-invert" style="background-image: url(&quot;data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22106%22%20height%3D%222%22%20viewBox%3D%220%200%20106%202%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M0%201H95%22%20stroke%3D%22url(%23paint0_linear_7612_24184)%22/%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22paint0_linear_7612_24184%22%20x1%3D%220%22%20y1%3D%221.5%22%20x2%3D%2295%22%20y2%3D%221.5%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23131316%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23545459%22/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E&quot;);"></div></div></div></div><div class="dds-relative dds-w-full"><button class="dds-hidden md:dds-block dds-absolute dds-right-0 xl:dds-right-[-48px] dds-top-[40%] dds-bg-white dds-shadow-md dds-p-3 dds-rounded-full dds-flex dds-items-center dds-justify-center dds-cursor-pointer dds-z
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-relative dds-w-full
+TEXT: O.M: Operation Mole UA16+ • Tamil Bookings Open Avengers: Doomsday UA16+ • Tamil, English New Release Train UA16+ • Tamil New Release Makkal Kaavalan UA16+ • Tamil Ramayana U • Tamil, Hindi New Release Vrushakarma UA16+ • Telugu, Tamil
+HTML:
+<div class="dds-relative dds-w-full"><button class="dds-hidden md:dds-block dds-absolute dds-right-0 xl:dds-right-[-48px] dds-top-[40%] dds-bg-white dds-shadow-md dds-p-3 dds-rounded-full dds-flex dds-items-center dds-justify-center dds-cursor-pointer dds-z-1 dds-mr-2 xl:dds-mr-0 dds-border-[0px]"><div class="dds-w-3 dds-h-3 dds-border-solid dds-border-l-0 dds-border-b-0 dds-border-r-2 dds-border-t-2 dds-rotate-45 dds-border-gray-600 dds-mr-1"></div></button><div class="dds-flex dds-overflow-x-auto dds-gap-3 md:dds-gap-4 dds-scroll-smooth dds-no-scrollbar dds-overflow-y-hidden" style="height: 100%;"><div class="dds-w-full dds-h-full item-cards"> <a href="/movies/o-m-operation-mole-movie-detail-225928" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+ dds-ml-[12px] md:dds-ml-[0px]"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-w-full image-shimmer dds-h-full dds-min-h-[218px] md:dds-min-h-[420px] dds-rounded-t-[16px] dds-max-w-[100%] dds-min-w-[100%]
+"></div></div><div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidden dds-whitespace-normal dds-line-clamp-2 dds-text-primary dds-my-0" style="line-height: 22px;">O.M: Operation Mole</h5><span class="dds-text-tertiary dds-text-sm dds-font-medium dds-overflow-hidden dds-whitespace-normal dds-line-clamp-1">UA16+ • Tamil</span></div></a></div><div class="dds-w-full dds-h-full item-cards"> <a href="/movies/avengers-doomsday-movie-detail-176735" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-text-sm dds-text-primary dds-font-semibold dds-absolute dds-right-[8px] dds-top-[8px] dds-z-2 dds-right-0 dds-px-2 dds-py-1 dds-bg-[var(--color-text-success)] dds-text-semibold dds-rounded-md dds-text-white">Bookings 
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-flex dds-overflow-x-auto dds-gap-3 md:dds-gap-4 dds-scroll-smooth dds-no-scrollbar dds-overflow-y-hidden
+TEXT: O.M: Operation Mole UA16+ • Tamil Bookings Open Avengers: Doomsday UA16+ • Tamil, English New Release Train UA16+ • Tamil New Release Makkal Kaavalan UA16+ • Tamil Ramayana U • Tamil, Hindi New Release Vrushakarma UA16+ • Telugu, Tamil
+HTML:
+<div class="dds-flex dds-overflow-x-auto dds-gap-3 md:dds-gap-4 dds-scroll-smooth dds-no-scrollbar dds-overflow-y-hidden" style="height: 100%;"><div class="dds-w-full dds-h-full item-cards"> <a href="/movies/o-m-operation-mole-movie-detail-225928" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+ dds-ml-[12px] md:dds-ml-[0px]"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-w-full image-shimmer dds-h-full dds-min-h-[218px] md:dds-min-h-[420px] dds-rounded-t-[16px] dds-max-w-[100%] dds-min-w-[100%]
+"></div></div><div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidden dds-whitespace-normal dds-line-clamp-2 dds-text-primary dds-my-0" style="line-height: 22px;">O.M: Operation Mole</h5><span class="dds-text-tertiary dds-text-sm dds-font-medium dds-overflow-hidden dds-whitespace-normal dds-line-clamp-1">UA16+ • Tamil</span></div></a></div><div class="dds-w-full dds-h-full item-cards"> <a href="/movies/avengers-doomsday-movie-detail-176735" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-text-sm dds-text-primary dds-font-semibold dds-absolute dds-right-[8px] dds-top-[8px] dds-z-2 dds-right-0 dds-px-2 dds-py-1 dds-bg-[var(--color-text-success)] dds-text-semibold dds-rounded-md dds-text-white">Bookings Open</div><div class="dds-w-full image-shimmer dds-h-full dds-min-h-[218px] md:dds-min-h-[420px] dds-rounded-t-[16px] dds-max-w-[100%] dds-min-w-[100%]
+"></div></div><div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidde
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: dds-w-full dds-h-full item-cards
+TEXT: Bookings Open Avengers: Doomsday UA16+ • Tamil, English
+HTML:
+<div class="dds-w-full dds-h-full item-cards"> <a href="/movies/avengers-doomsday-movie-detail-176735" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-text-sm dds-text-primary dds-font-semibold dds-absolute dds-right-[8px] dds-top-[8px] dds-z-2 dds-right-0 dds-px-2 dds-py-1 dds-bg-[var(--color-text-success)] dds-text-semibold dds-rounded-md dds-text-white">Bookings Open</div><div class="dds-w-full image-shimmer dds-h-full dds-min-h-[218px] md:dds-min-h-[420px] dds-rounded-t-[16px] dds-max-w-[100%] dds-min-w-[100%]
+"></div></div><div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidden dds-whitespace-normal dds-line-clamp-2 dds-text-primary dds-my-0" style="line-height: 22px;">Avengers: Doomsday</h5><span class="dds-text-tertiary dds-text-sm dds-font-medium dds-overflow-hidden dds-whitespace-normal dds-line-clamp-1">UA16+ • Tamil, English</span></div></a></div>
+----------------------------------------------------------------------
+
+TAG: A
+CLASS: 
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-c
+TEXT: Bookings Open Avengers: Doomsday UA16+ • Tamil, English
+HTML:
+<a href="/movies/avengers-doomsday-movie-detail-176735" class="
+ dds-h-full dds-min-h-[282px]  md:dds-min-h-[522px] dds-mx-[0px] sm:dds-mx-[0px] dds-min-w-[164px] dds-max-w-[346px] md:dds-min-w-[328px] lg:dds-min-w-[296px] md:dds-max-w-[500px] dds-flex dds-flex-col dds-items-center dds-border-subtle dds-border-solid dds-border-[1px] dds-rounded-[16px]
+"><div class="dds-relative dds-h-auto dds-w-auto"><div class="dds-text-sm dds-text-primary dds-font-semibold dds-absolute dds-right-[8px] dds-top-[8px] dds-z-2 dds-right-0 dds-px-2 dds-py-1 dds-bg-[var(--color-text-success)] dds-text-semibold dds-rounded-md dds-text-white">Bookings Open</div><div class="dds-w-full image-shimmer dds-h-full dds-min-h-[218px] md:dds-min-h-[420px] dds-rounded-t-[16px] dds-max-w-[100%] dds-min-w-[100%]
+"></div></div><div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidden dds-whitespace-normal dds-line-clamp-2 dds-text-primary dds-my-0" style="line-height: 22px;">Avengers: Doomsday</h5><span class="dds-text-tertiary dds-text-sm dds-font-medium dds-overflow-hidden dds-whitespace-normal dds-line-clamp-1">UA16+ • Tamil, English</span></div></a>
+----------------------------------------------------------------------
+
+TAG: DIV
+CLASS: 
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+
+TEXT: Avengers: Doomsday UA16+ • Tamil, English
+HTML:
+<div class="
+  dds-w-full dds-p-[12px] dds-flex dds-flex-col dds-self-start dds-items-start dds-gap-[2px] dds-pl-[12px]
+" style="position: relative;"><span class="dds-text-quaternary dds-text-sm dds-font-medium"></span><h5 class="dds-tracking-tight dds-text-lg dds-font-semibold dds-overflow-hidden dds-whitespace-normal dds-line-clamp-2 dds-text-primary dds-my-0" style="line-height: 22px;">Avengers: Doomsday</h5><span class="dds-text-tertiary dds-text-sm dds-font-medium dds-overflow-hidden dds-whitespace-normal dds-line-clamp-1">UA16+ • Tamil, English</span></div>
+----------------------------------------------------------------------
+
+PAGE TEXT
+Search for movies, cinemas and more
+Vettri Theatres RGB Laser, Chrompet, Chennai
+Grand Southern Trunk Road, Chrompet, Chennai, Tamil Nadu 600044, India
+Services & amenities
+Non-cancellable
+RGB Laser
+Food & Beverages
+4K
+Dolby Atmos
+Mobile Ticket
+Parking
++5 more
+DEC
+6
+Sun
+7
+Mon
+Filters
+Tamil
+Malayalam
+3D
+After 6 PM
+New Release
+English subtitle
+Available
+Filling fast
+Almost full
+Makkal Kaavalan
+UA16+ | Tamil
+Action, Drama, Thriller
+Tamil
+07:10 PM
+RAKESH VOLT LED
+10:40 PM
+VETTRI
+Train
+UA16+ | Tamil
+Action, Thriller
+Tamil
+10:45 PM
+RAKESH VOLT LED
+Ramayana
+U | Tamil
+Action, Adventure, Drama, Mythological
+Tamil
+06:30 PM
+VETTRI
+3D
+Mayan: Beyond the Shadows
+UA16+ | Malayalam
+Thriller, Mystery
+Malayalam
+11:00 PM
+KRISH
+AOT
+UA13+ | Tamil
+Drama, Romance
+Tamil
+07:00 PM
+KRISH
+Cinema Halls and Theatres in Top Cities
+Delhi NCR
+Bengaluru
+Chennai
+Gurgaon
+Jaipur
+Mumbai
+Pune
+Hyderabad
+Ghaziabad
+Noida
+Kolkata
+Agra
+Ahmedabad
+Now Showing in Ponneri
+O.M: Operation Mole
+UA16+ • Tamil
+Bookings Open
+Avengers: Doomsday
+UA16+ • Tamil, English
+New Release
+Train
+UA16+ • Tamil
+New Release
+Makkal Kaavalan
+UA16+ • Tamil
+Ramayana
+U • Tamil, Hindi
+New Release
+Vrushakarma
+UA16+ • Telugu, Tamil
+Explore Latest Movies in Ponneri by Language
+Hindi Movies
+English Movies
+Telugu Movies
+Tamil Movies
+Kannada Movies
+Bengali Movies
+Bhojpuri Movies
+Malayalam Movies
+Odia Movies
+Marathi Movies
+Punjabi Movies
+Explore Latest Movies in Ponneri by Genre
+Comedy Movies
+Action Movies
+Drama Movies
+Romance Movies
+Horror Movies
+Thriller Movies
+Crime Movies
+Mystery Movies
+Biography Movies
+Adventure Movies
+Animation Movies
+Family Movies
+Download App
+Customer Care
+FAQ
+Browse All
+Now Showing
+Coming Soon
+Movies
+Links
+Register
+Login
+Order
+Help
+Theatres
+Sakthi Cinemas - Thiruvannamalai
+Sakthi Cinemas - Gudiyatham
+Sree Shivaji Sree Vijay Cinemas
+Chembakassery Cinemas - Irinjalakuda
+VAB Theatre - Cheyyar
+Devi Chembakassery Cinemas - Cherpulassery
+Chembakassery Rimi Cinemas - Melattur
+City Chembakassery Cinemas - Kodakara
+Vettri Meenakshi - Tindivanam
+Chembakassery Vettukattil Cinema - Muvattupuzha
+Okaz Chembakassery - Mannarkkad
+Enquiry
+Support Service
+(24x7)
+Discover More Fun
+Movie Ticket Booking
+Event Tickets
+Things to do
+Copyright © 2026 Orbgen Technologies Pvt. Ltd. All rights reserved • Terms of Use • Privacy Policy
+
+Select Location
+All Cities
+
+LINKS AND BUTTONS
+{'tag': 'A', 'text': '', 'href': 'https://ticketnew.com/movies'}
+{'tag': 'A', 'text': 'Search for movies, cinemas and more', 'href': 'https://ticketnew.com/search'}
+{'tag': 'DIV', 'text': 'User Avatar', 'href': ''}
+{'tag': 'A', 'text': 'Search for movies, cinemas and more', 'href': 'https://ticketnew.com/search'}
+{'tag': 'A', 'text': 'Search for movies, cinemas and more', 'href': 'https://ticketnew.com/search'}
+{'tag': 'DIV', 'text': 'Like', 'href': ''}
+{'tag': 'DIV', 'text': 'Like', 'href': ''}
+{'tag': 'A', 'text': '6\nSun', 'href': 'https://ticketnew.com/movies/ponneri/vettri-theatres-rgb-laser-chrompet-chennai-c/4891?fromdate=2026-12-06'}
+{'tag': 'DIV', 'text': '6\nSun', 'href': ''}
+{'tag': 'A', 'text': '7\nMon', 'href': 'https://ticketnew.com/movies/ponneri/vettri-theatres-rgb-laser-chrompet-chennai-c/4891?fromdate=2026-12-07'}
+{'tag': 'DIV', 'text': '7\nMon', 'href': ''}
+{'tag': 'LI', 'text': 'Filters', 'href': ''}
+{'tag': 'LI', 'text': 'Tamil', 'href': ''}
+{'tag': 'LI', 'text': 'Malayalam', 'href': ''}
+{'tag': 'LI', 'text': '3D', 'href': ''}
+{'tag': 'LI', 'text': 'After 6 PM', 'href': ''}
+{'tag': 'LI', 'text': 'New Release', 'href': ''}
+{'tag': 'A', 'text': 'Makkal Kaavalan\nUA16+ | Tamil\nAction, Drama, Thriller', 'href': 'https://ticketnew.com/movies/makkal-kaavalan-movie-detail-235146'}
+{'tag': 'LI', 'text': '07:10 PM\nRAKESH VOLT LED', 'href': ''}
+{'tag': 'A', 'text': '', 'href': 'https://ticketnew.com/movies/seat-layout/8xkwre26r3t?encsessionid=4891-35584__1796564400__13__6362-obfb16-8xkwre26r3t&freeseating=false&fromsessions=true&type=CINEMAS&contentid=undefined'}
+{'tag': 'LI', 'text': '10:40 PM\nVETTRI', 'href': ''}
+{'tag': 'A', 'text': 'Train\nUA16+ | Tamil\nAction, Thriller', 'href': 'https://ticketnew.com/movies/train-movie-detail-168832'}
+{'tag': 'LI', 'text': '10:45 PM\nRAKESH VOLT LED', 'href': ''}
+{'tag': 'A', 'text': 'Ramayana\nU | Tamil\nAction, Adventure, Drama, Mythological', 'href': 'https://ticketnew.com/movies/ramayana-movie-detail-176276'}
+{'tag': 'LI', 'text': '06:30 PM\nVETTRI\n3D', 'href': ''}
+{'tag': 'A', 'text': 'Mayan: Beyond the Shadows\nUA16+ | Malayalam\nThriller, Mystery', 'href': 'https://ticketnew.com/movies/mayan-beyond-the-shadows-movie-detail-237240'}
+{'tag': 'LI', 'text': '11:00 PM\nKRISH', 'href': ''}
+{'tag': 'A', 'text': 'AOT\nUA13+ | Tamil\nDrama, Romance', 'href': 'https://ticketnew.com/movies/aot-movie-detail-239967'}
+{'tag': 'LI', 'text': '07:00 PM\nKRISH', 'href': ''}
+{'tag': 'A', 'text': 'Delhi NCR', 'href': 'https://ticketnew.com/movies/delhi-ncr/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Delhi NCR', 'href': ''}
+{'tag': 'A', 'text': 'Bengaluru', 'href': 'https://ticketnew.com/movies/bengaluru/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Bengaluru', 'href': ''}
+{'tag': 'A', 'text': 'Chennai', 'href': 'https://ticketnew.com/movies/chennai/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Chennai', 'href': ''}
+{'tag': 'A', 'text': 'Gurgaon', 'href': 'https://ticketnew.com/movies/gurgaon/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Gurgaon', 'href': ''}
+{'tag': 'A', 'text': 'Jaipur', 'href': 'https://ticketnew.com/movies/jaipur/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Jaipur', 'href': ''}
+{'tag': 'A', 'text': 'Mumbai', 'href': 'https://ticketnew.com/movies/mumbai/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Mumbai', 'href': ''}
+{'tag': 'A', 'text': 'Pune', 'href': 'https://ticketnew.com/movies/pune/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Pune', 'href': ''}
+{'tag': 'A', 'text': 'Hyderabad', 'href': 'https://ticketnew.com/movies/hyderabad/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Hyderabad', 'href': ''}
+{'tag': 'A', 'text': 'Ghaziabad', 'href': 'https://ticketnew.com/movies/ghaziabad/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Ghaziabad', 'href': ''}
+{'tag': 'A', 'text': 'Noida', 'href': 'https://ticketnew.com/movies/noida/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Noida', 'href': ''}
+{'tag': 'A', 'text': 'Kolkata', 'href': 'https://ticketnew.com/movies/kolkata/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Kolkata', 'href': ''}
+{'tag': 'A', 'text': 'Agra', 'href': 'https://ticketnew.com/movies/agra/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Agra', 'href': ''}
+{'tag': 'A', 'text': 'Ahmedabad', 'href': 'https://ticketnew.com/movies/ahmedabad/cinema-halls-and-movie-theatre'}
+{'tag': 'BUTTON', 'text': 'Ahmedabad', 'href': ''}
+{'tag': 'A', 'text': 'O.M: Operation Mole\nUA16+ • Tamil', 'href': 'https://ticketnew.com/movies/o-m-operation-mole-movie-detail-225928'}
+{'tag': 'A', 'text': 'Bookings Open\nAvengers: Doomsday\nUA16+ • Tamil, English', 'href': 'https://ticketnew.com/movies/avengers-doomsday-movie-detail-176735'}
+{'tag': 'A', 'text': 'New Release\nTrain\nUA16+ • Tamil', 'href': 'https://ticketnew.com/movies/train-movie-detail-168832'}
+{'tag': 'A', 'text': 'New Release\nMakkal Kaavalan\nUA16+ • Tamil', 'href': 'https://ticketnew.com/movies/makkal-kaavalan-movie-detail-235146'}
+{'tag': 'A', 'text': 'Ramayana\nU • Tamil, Hindi', 'href': 'https://ticketnew.com/movies/ramayana-movie-detail-176276'}
+{'tag': 'A', 'text': 'New Release\nVrushakarma\nUA16+ • Telugu, Tamil', 'href': 'https://ticketnew.com/movies/vrushakarma-movie-detail-210428'}
+{'tag': 'A', 'text': 'Hindi Movies', 'href': 'https://ticketnew.com/movies/list/hindi'}
+{'tag': 'BUTTON', 'text': 'Hindi Movies', 'href': ''}
+{'tag': 'A', 'text': 'English Movies', 'href': 'https://ticketnew.com/movies/list/english'}
+{'tag': 'BUTTON', 'text': 'English Movies', 'href': ''}
+{'tag': 'A', 'text': 'Telugu Movies', 'href': 'https://ticketnew.com/movies/list/telugu'}
+{'tag': 'BUTTON', 'text': 'Telugu Movies', 'href': ''}
+{'tag': 'A', 'text': 'Tamil Movies', 'href': 'https://ticketnew.com/movies/list/tamil'}
+{'tag': 'BUTTON', 'text': 'Tamil Movies', 'href': ''}
+{'tag': 'A', 'text': 'Kannada Movies', 'href': 'https://ticketnew.com/movies/list/kannada'}
+{'tag': 'BUTTON', 'text': 'Kannada Movies', 'href': ''}
+{'tag': 'A', 'text': 'Bengali Movies', 'href': 'https://ticketnew.com/movies/list/bengali'}
+{'tag': 'BUTTON', 'text': 'Bengali Movies', 'href': ''}
+{'tag': 'A', 'text': 'Bhojpuri Movies', 'href': 'https://ticketnew.com/movies/list/bhojpuri'}
+{'tag': 'BUTTON', 'text': 'Bhojpuri Movies', 'href': ''}
+{'tag': 'A', 'text': 'Malayalam Movies', 'href': 'https://ticketnew.com/movies/list/malayalam'}
+{'tag': 'BUTTON', 'text': 'Malayalam Movies', 'href': ''}
+{'tag': 'A', 'text': 'Odia Movies', 'href': 'https://ticketnew.com/movies/list/odia'}
+{'tag': 'BUTTON', 'text': 'Odia Movies', 'href': ''}
+{'tag': 'A', 'text': 'Marathi Movies', 'href': 'https://ticketnew.com/movies/list/marathi'}
+{'tag': 'BUTTON', 'text': 'Marathi Movies', 'href': ''}
+{'tag': 'A', 'text': 'Punjabi Movies', 'href': 'https://ticketnew.com/movies/list/punjabi'}
+{'tag': 'BUTTON', 'text': 'Punjabi Movies', 'href': ''}
+{'tag': 'A', 'text': 'Comedy Movies', 'href': 'https://ticketnew.com/movies/list/comedy'}
+{'tag': 'BUTTON', 'text': 'Comedy Movies', 'href': ''}
+{'tag': 'A', 'text': 'Action Movies', 'href': 'https://ticketnew.com/movies/list/action'}
+{'tag': 'BUTTON', 'text': 'Action Movies', 'href': ''}
+{'tag': 'A', 'text': 'Drama Movies', 'href': 'https://ticketnew.com/movies/list/drama'}
+{'tag': 'BUTTON', 'text': 'Drama Movies', 'href': ''}
+{'tag': 'A', 'text': 'Romance Movies', 'href': 'https://ticketnew.com/movies/list/romance'}
+{'tag': 'BUTTON', 'text': 'Romance Movies', 'href': ''}
+{'tag': 'A', 'text': 'Horror Movies', 'href': 'https://ticketnew.com/movies/list/horror'}
+{'tag': 'BUTTON', 'text': 'Horror Movies', 'href': ''}
+{'tag': 'A', 'text': 'Thriller Movies', 'href': 'https://ticketnew.com/movies/list/thriller'}
+{'tag': 'BUTTON', 'text': 'Thriller Movies', 'href': ''}
+{'tag': 'A', 'text': 'Crime Movies', 'href': 'https://ticketnew.com/movies/list/crime'}
+{'tag': 'BUTTON', 'text': 'Crime Movies', 'href': ''}
+{'tag': 'A', 'text': 'Mystery Movies', 'href': 'https://ticketnew.com/movies/list/mystery'}
+{'tag': 'BUTTON', 'text': 'Mystery Movies', 'href': ''}
+{'tag': 'A', 'text': 'Biography Movies', 'href': 'https://ticketnew.com/movies/list/biography'}
